@@ -1,0 +1,12 @@
+{
+    "name": "WES MultiQC Tutorial",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "customizations": {
+        "vscode": {
+            "settings": {},
+            "extensions": []
+        }
+    }
+}
